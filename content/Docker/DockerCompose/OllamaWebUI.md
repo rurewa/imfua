@@ -155,6 +155,11 @@ docker exec -it ollama ollama list
 NAME                     ID              SIZE      MODIFIED
 qwen-1.5b-fast:latest    27e5ef3c667e    986 MB    3 seconds ago
 ```
+Полноценный диалог, где вы пишете сообщение, модель отвечает, и вы можете продолжать беседу:
+```shell
+docker exec -it ollama ollama run qwen-1.5b-fast
+```
+выйти из чата: Напишите команду `/bye` и нажмите **Enter** или нажмите комбинацию клавиш **Ctrl+D.**
 
 ---
 
