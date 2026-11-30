@@ -21,7 +21,7 @@
 ```shell
 docker stop $(docker ps -q)
 ```
-Удалить все остановленные или не запущенные (Exited, Created) учебные контейнеры:
+Удалить все остановленные или не запущенные (**Exited**, **Created**) учебные контейнеры:
 ```shell
 docker container prune
 ```
