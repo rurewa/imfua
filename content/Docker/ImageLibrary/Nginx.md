@@ -110,7 +110,7 @@ curl http://localhost:81/
 ```
 ![Скрин вывода curl](img/curl_nginx.png)
 
-Способ 2 - [Открыть в браузере приложение из 2-го контейнера по адресу http://localhost:81/](http://localhost:81/)
+Способ 2 - [Открыть в браузере приложение по адресу http://localhost:81/](http://localhost:81/)
 
 ![Скрин nginx в браузере](img/web_nginx.png)
 
@@ -151,21 +151,17 @@ docker rm my-nginx
 ```shell
 docker run -d --name nginx-my -p 82:80 nginx
 ```
+изменены имя и порт приложения.
+```shell
+docker ps -a
+```
 ![Тут нужен скриншот вывода]()
 
-> изменить имя и порт приложения!
-
 [Открыть в браузере приложение из 2-го контейнера по адресу http://localhost:82/](http://localhost:82/)
-
-И можно удалить ещё и образ загруженного ранее **Nginx**:
 
 Получить id образа
 ```shell
 docker images
-```
-Опционально можно удалить по `id` нужный образ
-```shell
-docker rmi id_образа
 ```
 ![Скрин состояния docker images](img/rm_image.png)
 
@@ -243,22 +239,11 @@ docker restart my-nginx
 ```
 Зайти в контейнер
 ```shell
-docker exec -it my-nginx /bin/bash
-```
-или
-```shell
 docker exec -it my-nginx bash
 ```
-или
-```shell
-docker exec -it my-nginx /bin/sh
-```
-или
-```shell
-docker exec -it my-nginx sh
-```
 Внутри контейнера можно повыполнять некоторые команды Linux
-Получить информацию об ОС контейнера
+
+Получить информацию об ОС контейнера:
 ```shell
 uname -a
 ```
@@ -361,6 +346,10 @@ docker container prune $(docker ps -q)
 Удалить все образы
 ```shell
 docker rmi $(docker images -q)
+```
+Или удалить по `id` нужный образ
+```shell
+docker rmi id_образа
 ```
 **Результат оформить в виде отдельного `README.md` со скриншотами ваших действий и прислать ссылку преподавателю.**
 
