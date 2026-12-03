@@ -130,6 +130,30 @@
 
 > **Осталось добавить в корень вашего  репозитория папку `myNotes` с файлом `README.md` в ней и внутри файла заголовок "Мои заметки" и запушить.**
 
+03.12 8582 ОС и среды
+
+Тема занятия: Docker Image - доделывание лаб. Dockerfile
+- Прислать скриншот статистики по "слепой печати"
+- Прислать ссылку на свой репозиторий с `README.md`
+- Прислать скриншот вывода команды `git config list` (кто ещё не присылал)
+- Прислать скриншот вывода команды `wsl --version` (кто ещё не присылал)
+- Проверить WSL 2.0 (Ubuntu) - прислать скриншоты с `neofetch` или `fastfetch` (кто ещё не присылал)
+- Прислать скриншот вывода команды `docker version` (кто ещё не присылал)
+- Прислать скриншот вывода команды `docker run hello-world` (кто ещё не присылал)
+- Установить и настроить весь необходимый софт по моему README.md https://github.com/rurewa/imfua
+- Выполнить и прислать мне лабораторные работы по Docker Image https://github.com/rurewa/imfua/blob/main/content/Docker/ImageLibrary/README.md
+- Docker
+    - Просмотр видеоролика +
+    - hello-world +
+    - Congratulation - не доделали. Осталось войти в контейнер
+    - Самостоятельные работы: начали
+        - Docker Images +/-
+        - Dockerfile
+        - Docker Compose
+- Профессиональная работа с Git: Issues и Pull Request
+
+Отличники: Николаев (), Савичев (.), Иванов (), Ненадовец (.), Попков (), Козлов (2), Сёмиков (), Гиматов (), Макеев (), Лавренко (),
+
 02.12 4610 ИС и технологии
 
 Староста: Корябкин, зам.Бондаренко, зам.зама?
@@ -207,7 +231,7 @@
 - Прислать скриншот вывода команды `docker version` (кто ещё не присылал)
 - Прислать скриншот вывода команды `docker run hello-world` (кто ещё не присылал)
 - Установить и настроить весь необходимый софт по моему README.md https://github.com/rurewa/imfua
-- Выполнить и прислать мне лабораторные работа по Docker Image https://github.com/rurewa/imfua/blob/main/content/Docker/ImageLibrary/README.md
+- Выполнить и прислать мне лабораторные работы по Docker Image https://github.com/rurewa/imfua/blob/main/content/Docker/ImageLibrary/README.md
 - Docker
     - Просмотр видеоролика +
     - hello-world +
