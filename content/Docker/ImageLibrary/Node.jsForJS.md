@@ -60,7 +60,7 @@ console.log('Hello from Docker!');
 ```
 Для выхода из консоли:
 ```shell
-exit
+.exit
 ```
 или сразу всё вместе:
 ```shell
