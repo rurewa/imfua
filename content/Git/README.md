@@ -118,23 +118,28 @@ git status
 ```shell
 git status
 ```
-
 Показать состояние удалённого (от слова "далеко") репозитория
 ```shell
 git remote show origin
 ```
-
 Показать сравнение изменения файлов до и после (до `git add`)
-
-```git diff```
+```shell
+git diff
+```
 сравнение до ```git add и git commit -m```. Чтобы выйти из режима просмотра изменений, выполните `Q`
 
-```git diff --staged```
+```shell
+git diff --staged
+```
 Чтобы выйти из режима просмотра изменений, выполните `Q`
 
 Отменить изменения
 ```shell
 git restore README.md
+```
+Убрать указанный файл из индекса:
+```shell
+git rm --cached hex-loader
 ```
 
 ### 7. Подготовить файлы к коммиту (добавить)
