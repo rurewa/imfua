@@ -210,5 +210,6 @@ exit
 ### Ссылки
 
 - [Docker Reminder](https://www.altlinux.org/Docker_Reminder)
+- [Руководство по созданию приложения-контейнера с помощью Visual Studio Code](https://learn.microsoft.com/ru-ru/visualstudio/docker/tutorials/docker-tutorial?WT.mc_id=vscode_docker_aka_getstartedwithdocker)
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!
