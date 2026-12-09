@@ -48,7 +48,21 @@
 1. Для пользователей **Windows 10/11** установку приложений в **Windows** рекомендуется использовать [**WinGet**](https://learn.microsoft.com/ru-ru/windows/package-manager/winget/)! Проверить у себя в **PowerShell** установленный **WinGet** командой `winget --info`. Если не установлен, то:
     - Установить [WinGet - Windows Package Manager](https://apps.microsoft.com/detail/9nblggh4nns1?hl=ru-RU&gl=RU) или [с Github](https://github.com/microsoft/winget-cli/releases)
 1. Приложение [Teams](https://teams.microsoft.com/v2/) или браузер [Edge](https://www.microsoft.com/ru-ru/edge/download?form=MA13FW) или в **PowerShell** - `winget install Microsoft.Teams` и `winget install Microsoft.Edge`
-1. **Git** (Git-Bash) [Git-Bash](https://git-scm.com/) или установить в **PowerShell** командой `winget install Git.Git` или `winget install --id Git.Git -e --source winget`
+1. **Git** (Git-Bash) [Git-Bash](https://git-scm.com/)
+    - Установить в **Windows** через терминал **PowerShell (Администратор)** командой `winget install Git.Git` или `winget install --id Git.Git -e --source winget`
+    - Установить **Ubuntu WSL**:
+    ```shell
+    sudo apt update && sudo apt install git
+    ```
+    - Установить **Alt Linux 11**:
+    ```shell
+    su - -c "apt-get update && apt-get install git"
+    ```
+    - Установить в **macOS**:
+    ```shell
+    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+    brew install git
+    ```
 1. **Micro** - консольный текстовый редактор (требуется для редакторивания слияний в **Git**)
     - Установить в **Windows**:
     ```shell
