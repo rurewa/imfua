@@ -1,4 +1,4 @@
-## MySQL база данных
+## `MySQL` база данных
 
 - > ## Для выполнения этого задания используйте WSL или любой другой Linux или Mac!
 
@@ -73,7 +73,7 @@ docker exec -it my-mysql mysql -u root -p
 
 Получить список баз данных:
 ```sql
-sql
+SHOW DATABASES;
 ```
 Получить версию:
 ```sql
