@@ -138,6 +138,8 @@ What can you do?
 
 ### Вариант 2. Ollama + Open WebUI
 
+> #### Перед выполнением 2 варианта рекомендуется выполнить подготовку Docker, чтобы начать с "чистого листа"
+
 ```shell
 docker run -d -p 3000:8081 -v ollama:/root/.ollama -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:ollama
 ```
@@ -171,6 +173,8 @@ docker exec -it open-webui ollama list
 ---
 
 ### Вариант 3. Ollama + Open WebUI в двух контейнерах
+
+> #### Перед выполнением 3 варианта рекомендуется выполнить подготовку Docker, чтобы начать с "чистого листа"
 
 Остановим и удалим контейнер с 2 вариантом Open WebUI
 ```shell
@@ -212,15 +216,14 @@ docker exec -it ollama ollama rm llama3.2
 
 https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/tree/main?spm=a2ty_o01.29997173.0.0.7f59c921DR5mIT
 
-
 - Перейдите на сайт Hugging Face. Для Llama 3.2 отлично подходят квантованные версии от пользователя bartowski.
 - Ссылка для Llama 3.2 (3B): (https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/tree/main?spm=a2ty_o01.29997173.0.0.7f59c921DR5mIT)
 - Ссылка для Qwen 2.5 (7B): (https://huggingface.co/bartowski/Qwen2.5-7B-Instruct-GGUF/tree/main?spm=a2ty_o01.29997173.0.0.7f59c921DR5mIT)
 - Найдите файл с окончанием `Q4_K_M.gguf` (это оптимальный баланс скорости и качества). Например: `Llama-3.2-3B-Instruct-Q4_K_M.gguf`.
-- Скачайте его на свой компьютер (в папку Загрузки / Downloads).
-- Скопируйте файл внутрь контейнера Docker
+- Скачайте его на свой компьютер (в папку Загрузки/Downloads).
+- Скопируйте файл внутрь контейнера **Docker**
 
-Откройте терминал Linux и выполните команду (замените имя файла на то, которое вы скачали):
+Откройте терминал **Linux** и выполните команду (замените имя файла на то, которое вы скачали):
 
 # Копируем файл с хоста в папку /tmp внутри контейнера ollama
 ```shell
@@ -243,7 +246,6 @@ using existing layer sha256:6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f29
 writing manifest
 success
 ```
-
 - [Открываем в браузере http://localhost:81/](http://localhost:81/)
 
 Укажите e-mail и придумайте пароль для локального личного кабинета Open WebUI
@@ -252,19 +254,17 @@ success
 
 Если локальная модель не доступна, то приступайте с шагу ниже.
 
-### Опционально: полная очистка Open WebUI (безопасная)
+### Опционально (не обязательно): полная очистка Open WebUI (безопасная)
 
 1. Останавливаем и удаляем контейнер
 ```shell
 docker stop open-webui
 docker rm open-webui
 ```
-
 2. УДАЛЯЕМ том с данными (именно это сбросит кэш и настройки)
 ```shell
 docker volume rm open-webui
 ```
-
 3. Запускаем контейнер заново с чистого листа
 ```shell
 docker run -d \
@@ -285,5 +285,3 @@ docker run -d \
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!
-
-
