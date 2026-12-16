@@ -132,9 +132,83 @@
 
 16.12 9681 ОС и среды
 
+Тема занятия: Issues и Dockerfile.
+- Прислать ссылку на свой репозиторий с `README.md`
+- Прислать скриншот статистики по "слепой печати"
+- Выполнить требования к ПО по моему README.md https://github.com/rurewa/imfua
+- Прислать скриншот вывода команды `git config list` (кто ещё не присылал)
+- Прислать скриншот вывода команды `wsl --version` (кто ещё не присылал)
+- Проверить WSL 2.0 (Ubuntu) - прислать скриншоты с `neofetch` или `fastfetch` (кто ещё не присылал)
+- Прислать скриншот вывода команды `docker version` (кто ещё не присылал)
+- Прислать скриншот вывода команды `docker run hello-world` (кто ещё не присылал)
+- Прислать ссылку на выполненные лабораторные по Docker image https://github.com/rurewa/imfua/blob/main/content/Docker/ImageLibrary/README.md
+- Устанавливали весь необходимый софт +
+- Показать основы редактирования текста +
+- Markdown +
+- Mermaid +
+- Настройки Git +
+- Основы Bash CLI +
+- Основы Bash-скриптинга +
+- Основы Git +
+- Ubuntu WSL +
+- Самостоятельные работы:
+    - README.md с Markdown + Mermaid (сделать в сл.пару + Issue)
+    - Скриптование на Bash +
+    - Статический сайт на Github Pages +
+    - Командная работа на Github Pages +
+- Docker - начали +
+    - Просмотр видеоролика +
+    - hello-world +
+    - Congratulation +
+    - Nginx +
+    - Начали выполнять лабы по Docker Image +
+    - Issues () на примере какой-нибудь лабы
+- Профессиональная работа с Git: Issues и Pull Request
+
+Отличники:
+
+16.12 8583 Основы проектирования БД
+
+Тема занятия: Issues и Dockerfile
+- Прислать ссылку на свой учебный Git-репозиторий по предмету
+- Прислать мне скриншоты:
+    - Прислать скриншот статистики по "слепой печати"
+    - Прислать скриншот вывода команд `wsl --version` и `wsl --status` (только те, кто ещё не прислал)
+    - Прислать скриншот вывода команды `git version` и `git config --list` (только те, кто ещё не прислал)
+    - Прислать скриншот вывода команд `fastfetch` или `neofetch` из Ubuntu WSL (только те, кто ещё не прислал)
+    - Docker - прислать скриншоты `docker version` `hello-world` (только те, кто ещё не прислал)
+- Установить и настроить весь необходимый софт по моему README.md https://github.com/rurewa/imfua
+- Прислать ссылку на выполненные лабораторные по Docker image https://github.com/rurewa/imfua/blob/main/content/Docker/ImageLibrary/README.md
+- Установить весь необходимый софт +
+- Настройки и основы работы в  VSCode +
+- Основы редактирования текста и Markdown +
+- Mermaid +
+- Настройки Git +
+- Командная строка PowerShell/GitBash/Bash +
+- Основы Git - остановились на merge +
+- Ubuntu WSL
+- Самостоятельные работы:
+    - Красивый README.md с Markdown +
+    - README.md с Markdown + Mermaid +
+    - Скриптование на Bash +
+    - Статический сайт на Github Pages +
+    - Командная работа на Github Pages +
+- Docker
+    - Просмотр видеоролика +
+    - hello-world +
+    - Congratulation +
+    - Самостоятельные работы:
+        - Docker Images + (почти все доделали)
+        - Issues () на примере какой-нибудь лабы (обязательно с этого начать)
+        - Dockerfile
+        - Docker Compose
+- Профессиональная работа с Git: Issues () и Pull Request
+
+Отличники:
+
 15.12 9681 ОС и среды
 
-Тема занятия: Dockerfile. Docker image - доделывание лабораторных
+Тема занятия: Dockerfile.
 - Прислать ссылку на свой репозиторий с `README.md`
 - Прислать скриншот статистики по "слепой печати"
 - Выполнить требования к ПО по моему README.md https://github.com/rurewa/imfua
