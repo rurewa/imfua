@@ -20,7 +20,7 @@ my-ts-app/
 
 В каталоге для Docker-проектов создать одной bash-командой всю структуру для нового приложения:
 ```shell
-mkdir -p my-ts-app/src && touch my-ts-app/Dockerfile my-ts-app/package.json my-ts-app/tsconfig.json my-ts-app/.dockerignore my-ts-app/src/index.ts && cd my-ts-app
+cd .. && mkdir -p my-ts-app/src && touch my-ts-app/Dockerfile my-ts-app/package.json my-ts-app/tsconfig.json my-ts-app/.dockerignore my-ts-app/src/index.ts && cd my-ts-app
 ```
 
 ### 2. Содержимое файла `Dockerfile`

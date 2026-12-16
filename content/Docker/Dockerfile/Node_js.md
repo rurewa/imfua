@@ -18,7 +18,7 @@ my-node-app/
 
 В каталоге для Docker-проектов создать одной bash-командой всю структуру для нового приложения:
 ```shell
-mkdir -p my-node-app && touch my-node-app/Dockerfile my-node-app/package.json my-node-app/app.js my-node-app/.dockerignore && cd my-node-app
+cd .. && mkdir -p my-node-app && touch my-node-app/Dockerfile my-node-app/package.json my-node-app/app.js my-node-app/.dockerignore && cd my-node-app
 ```
 
 ### 2. Содержимое файла `Dockerfile`

@@ -16,7 +16,7 @@ pascal-app/
 ```
 В каталоге для Docker-проектов создать одной bash-командой всю структуру для нового приложения:
 ```shell
-mkdir -p pascal-app && touch pascal-app/Dockerfile pascal-app/hello.pas && cd pascal-app
+cd .. && mkdir -p pascal-app && touch pascal-app/Dockerfile pascal-app/hello.pas && cd pascal-app
 ```
 
 ### 2. Содержимое файла `Dockerfile`

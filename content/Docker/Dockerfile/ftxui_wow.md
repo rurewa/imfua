@@ -18,7 +18,7 @@ ftxui-wow/
 
 В каталоге для Docker-проектов создать одной bash-командой всю структуру для нового приложения:
 ```shell
-mkdir -p ftxui-wow && touch ftxui-wow/Dockerfile ftxui-wow/main.cpp ftxui-wow/CMakeLists.txt && cd ftxui-wow
+cd .. && mkdir -p ftxui-wow && touch ftxui-wow/Dockerfile ftxui-wow/main.cpp ftxui-wow/CMakeLists.txt && cd ftxui-wow
 ```
 
 ### 2. Содержимое файла `main.cpp` (приложения с меню)

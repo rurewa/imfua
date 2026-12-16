@@ -18,7 +18,7 @@ php-docker/
 
 В каталоге для Docker-проектов создать одной bash-командой всю структуру для нового приложения:
 ```shell
-mkdir -p php-docker/src && touch php-docker/Dockerfile php-docker/src/index.php && cd php-docker
+cd .. && mkdir -p php-docker/src && touch php-docker/Dockerfile php-docker/src/index.php && cd php-docker
 ```
 
 ### 2. Содержимое файла `Dockerfile`

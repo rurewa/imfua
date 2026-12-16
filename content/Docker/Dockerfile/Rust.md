@@ -21,7 +21,7 @@ rust-docker/
 
 В каталоге для Docker-проектов создать одной bash-командой всю структуру для нового приложения:
 ```shell
-mkdir -p rust-docker/src && touch rust-docker/Dockerfile rust-docker/Cargo.toml .dockerignore rust-docker/src/main.rs && cd rust-docker
+cd .. && mkdir -p rust-docker/src && touch rust-docker/Dockerfile rust-docker/Cargo.toml .dockerignore rust-docker/src/main.rs && cd rust-docker
 ```
 
 ### 2. Содержимое файла `Dockerfile`

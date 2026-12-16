@@ -15,7 +15,7 @@ my-python-app/
 
 В каталоге для Docker-проектов создать одной bash-командой всю структуру для нового приложения:
 ```shell
-mkdir -p my-python-app && touch my-python-app/Dockerfile my-python-app/app.py && cd my-python-app
+cd .. && mkdir -p my-python-app && touch my-python-app/Dockerfile my-python-app/app.py && cd my-python-app
 ```
 
 ### 2. Содержимое файла `Dockerfile`

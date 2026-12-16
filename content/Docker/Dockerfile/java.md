@@ -23,7 +23,7 @@ my-java-app/
 
 В каталоге для Docker-проектов создать одной bash-командой всю структуру для нового приложения:
 ```shell
-mkdir -p my-java-app/src/main/java/com/example && \
+cd .. && mkdir -p my-java-app/src/main/java/com/example && \
 touch my-java-app/Dockerfile my-java-app/pom.xml my-java-app/src/main/java/com/example/MyApp.java && cd my-java-app
 ```
 
