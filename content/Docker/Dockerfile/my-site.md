@@ -15,7 +15,7 @@ my-website/
 
 В каталоге для Docker-проектов создать одной bash-командой всю структуру для нового приложения:
 ```shell
-mkdir -p my-website && touch my-website/Dockerfile my-website/index.html && cd my-website
+cd .. && mkdir -p my-website && touch my-website/Dockerfile my-website/index.html && cd my-website
 ```
 
 Файл `index.html`:
@@ -35,14 +35,13 @@ mkdir -p my-website && touch my-website/Dockerfile my-website/index.html && cd m
 </html>
 ```
 
-
 Файл `Dockerfile`:
 ```dockerfile
 # Используем официальный легковесный образ Nginx
 FROM nginx:alpine
 # Копируем наш HTML-файл в стандартную директорию Nginx
 COPY index.html /usr/share/nginx/html/index.html
-# Открываем порт (документация)
+# Открываем порт
 EXPOSE 80
 ```
 
@@ -56,7 +55,6 @@ docker build -t my-site .
 ```shell
 docker run -d -p 8081:80 --name my-site -v "$(pwd)":/usr/share/nginx/html my-site
 ```
-
 Пояснение:
 * `-v "$(pwd)":/usr/share/nginx/html` — монтирует вашу текущую папку (где лежит `index.html`) в директорию, откуда **Nginx** берёт файлы.
 * `$(pwd)` в **Linux/macOS/Git Bash**; в **PowerShell** используйте `${PWD}`.

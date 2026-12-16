@@ -48,7 +48,7 @@ docker builder prune -a
 
 ***
 
-### 2. Загрузить, создать и апустить контейнер с **simple-http-server** для раздачи файлов
+### 2. Загрузить, создать и запустить контейнер с **simple-http-server** для раздачи файлов
 
 в **Git-Bash/Linux/WSL 2.0/Mac**
 ```shell
