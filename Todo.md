@@ -141,7 +141,7 @@
 - Проверить WSL 2.0 (Ubuntu) - прислать скриншоты с `neofetch` или `fastfetch` (кто ещё не присылал)
 - Прислать скриншот вывода команды `docker version` (кто ещё не присылал)
 - Прислать скриншот вывода команды `docker run hello-world` (кто ещё не присылал)
-- Прислать ссылку на выполненные лабораторные по Docker image https://github.com/rurewa/imfua/blob/main/content/Docker/ImageLibrary/README.md
+- Прислать ссылку на выполненные лабораторные по Docker image https://github.com/rurewa/imfua/blob/main/content/Docker/Dockerfile/README.md
 - Устанавливали весь необходимый софт +
 - Показать основы редактирования текста +
 - Markdown +
@@ -162,10 +162,11 @@
     - Congratulation +
     - Nginx +
     - Начали выполнять лабы по Docker Image +
-    - Issues () на примере какой-нибудь лабы
+    - Issues (+) на примере какой-нибудь лабы
+    - Dockerfile .
 - Профессиональная работа с Git: Issues (+) и Pull Request
 
-Отличники: Ремизов (2), Лузянин (), Трубин (2), Давыдов (), Сухинин (),
+Отличники: Ремизов (2), Лузянин (2), Трубин (2), Давыдов (), Сухинин (2),
 
 16.12 8583 Основы проектирования БД
 
