@@ -249,4 +249,32 @@ docker exec -it ollama ollama create my-smart-model -f /tmp/Modelfile-adv
 
 https://huggingface.co/bartowski/microsoft_Phi-4-mini-instruct-GGUF/resolve/main/microsoft_Phi-4-mini-instruct-Q4_K_M.gguf?download=true
 
+
+## Обновление ollama/ollama, Open WebUI в проекте ollama-stack
+
+Вернуться в каталог проекта `ollama-stack`:
+```shell
+cd ollama-stack/
+```
+Выполнить загрузку самых последних версий образов проекта:
+```shell
+docker compose pull
+```
+Пересоздать контейнеры из новых образов:
+```shell
+docker compose up -d
+```
+Флаг -d означает запуск в фоновом режиме
+
+После обновления старые версии образов остаются на диске как "висячие" (dangling). Эта команда безопасно удалит их, освободив место:
+```shell
+docker image prune -f
+```
+Получить доступные в контейнере AI-модели:
+```shell
+docker exec -it ollama ollama list
+```
+
+
+
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!
