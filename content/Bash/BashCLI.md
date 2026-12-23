@@ -242,6 +242,10 @@ stat имя_файла
 ```shell
 cat имя_файла
 ```
+или
+```shell
+batcat имя_файла
+```
 Отредактировать текстовый файл
 ```shell
 nano имя_файла
@@ -290,7 +294,7 @@ cd newDir
 ```shell
 cd ..
 ```
-Вернуться в предыдушую папку
+Вернуться в предыдущую папку
 ```shell
 cd -
 ```
@@ -362,17 +366,21 @@ time python3 main.py
 ```shell
 touch {1..3}.txt
 ```
-Создать сразу несколько пустых папкок
+Создать сразу несколько пустых папок
 ```shell
 mkdir folder{1..3}
 ```
 Удалить сразу несколько файлов
 ```shell
-rm {1..3}.txt
+rm -i {1..3}.txt
 ```
 Удалить сразу несколько папок
 ```shell
 rm -rf folder{1..3}
+```
+или
+```shell
+rmdir Dir{1..3}
 ```
 Создать сложную структуру проекта
 ```
@@ -449,6 +457,8 @@ docker run --rm -it bcbcarl/hollywood
 ```shell
 nyancat
 ```
+Остановить показ по `Ctrl+C`
+
 Дум
 ```shell
 docker run --rm -it --shm-size=512m -p 6901:6901 -e VNC_PW=password kasmweb/doom:1.19.0
@@ -457,6 +467,8 @@ docker run --rm -it --shm-size=512m -p 6901:6901 -e VNC_PW=password kasmweb/doom
 
 Логин: `kasm_user`
 Пароль: `password`
+
+Остановить показ по `Ctrl+C`
 
 ***
 
