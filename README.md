@@ -226,8 +226,6 @@ git config --global user.email "rosa@mail.ru"
 1. В **Docker Desktop Windows** настройте **File sharing** - `C:\`, **WSL integration** - `ON/Ubuntu` и **Choose Virtual Mashine** - `WSL 2
 1. Перезагрузить компьютер;
 
-> Если компьютер не тянет в **WSL 2.0** и **Docker**, то можно ограничется [Codespace](https://github.com/features/codespaces) (но не желательно, т.к. очень ограниченный функционал!)
-
 > Для лучшего выполнения создания и запуска контейнеров можно использовать установленную в **WSL** систему **Ubuntu**, которую можно вызвать из **Главного меню**. Чтобы **VS Code** мог работать с **Ubuntu**, нужно в нём установить расширение **WSL** и запускать **VS Code** из командной строки **Ubuntu** командой `code .`
 
 [Образовательные материалы по **Docker** для начинающих](/content/Docker/README.md)
